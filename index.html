@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Theorita · Una melodía mágica para tu servidor de Discord</title>
+  <meta name="description" content="Theorita es un bot de música para Discord que reproduce YouTube, YouTube Music y Spotify con comandos de barra.">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="petals" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="brand-logo">✦</span> Theorita</a>
+      <nav class="nav-links">
+        <a href="#funciones">Magia</a>
+        <a href="#comandos">Hechizos</a>
+        <a href="#tecnologia">El viaje</a>
+        <a href="privacidad.html">Privacidad</a>
+        <a href="terminos.html">Términos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="emblem" aria-hidden="true">
+          <svg class="circle" viewBox="0 0 200 200">
+            <g fill="none" stroke="#b8924a" stroke-width="0.8">
+              <circle cx="100" cy="100" r="96"/>
+              <circle cx="100" cy="100" r="88" stroke-dasharray="2 4"/>
+              <polygon points="100,12 176,144 24,144"/>
+              <polygon points="100,188 24,56 176,56"/>
+              <circle cx="100" cy="100" r="44"/>
+            </g>
+            <g fill="#b8924a" font-family="Cinzel, serif" font-size="7" letter-spacing="2">
+              <text><textPath href="#anillo">✦ MELODIA ✦ VIAJE ✦ RECUERDO ✦ CANCION ✦ MAGIA ✦ ARMONIA ✦</textPath></text>
+            </g>
+            <defs><path id="anillo" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+          </svg>
+          <svg class="circle inner" viewBox="0 0 200 200">
+            <g fill="none" stroke="#5f87bd" stroke-width="1" opacity="0.7">
+              <circle cx="100" cy="100" r="95" stroke-dasharray="1 6"/>
+              <rect x="40" y="40" width="120" height="120" transform="rotate(45 100 100)"/>
+              <rect x="40" y="40" width="120" height="120"/>
+            </g>
+          </svg>
+          <div class="core">♪</div>
+        </div>
+        <p class="kicker">~ Una melodía para el camino ~</p>
+        <h1>Theorita</h1>
+        <p class="lead">Una maga de la música para tu servidor. Dale un link de YouTube, YouTube Music o Spotify, o el nombre de una canción, y la hará sonar en tu canal de voz.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://discord.com/oauth2/authorize?client_id=1581525730779602967&amp;scope=bot+applications.commands&amp;permissions=3165184" target="_blank" rel="noopener">✦ Agregar a tu servidor</a>
+          <a class="btn" href="#comandos">Ver los hechizos</a>
+        </div>
+        <div class="badges">
+          <span class="badge">YouTube</span>
+          <span class="badge">YouTube Music</span>
+          <span class="badge">Spotify</span>
+          <span class="badge">Comandos de barra</span>
+          <span class="badge">Día y noche</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true">✦</div>
+
+    <section id="funciones">
+      <div class="wrap">
+        <h2 class="section-title">Magia de la melodía</h2>
+        <p class="section-sub">Pequeños hechizos para que el viaje nunca quede en silencio.</p>
+        <div class="grid">
+          <article class="card">
+            <div class="icon">🔮</div>
+            <h3>Links o búsqueda</h3>
+            <p>Acepta canciones, playlists y álbumes de YouTube, YouTube Music y Spotify. También busca por nombre.</p>
+          </article>
+          <article class="card">
+            <div class="icon">📖</div>
+            <h3>Grimorio de canciones</h3>
+            <p>Agrega canciones al final o como siguiente, mezcla, quita y revisa la cola por páginas.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🌙</div>
+            <h3>Repetir y volumen</h3>
+            <p>Repite una canción o la cola entera y ajusta el volumen de 0 a 150 %.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🍃</div>
+            <h3>Se despide solo</h3>
+            <p>Deja el canal cuando queda vacío o pasa un rato sin música, para no ocupar el canal.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🛡️</div>
+            <h3>Barrera protectora</h3>
+            <p>Usa el cifrado de voz de extremo a extremo (DAVE) que Discord exige desde 2026.</p>
+          </article>
+          <article class="card">
+            <div class="icon">⏳</div>
+            <h3>Mil años despierta</h3>
+            <p>Corre como servicio de Windows: arranca solo, se recupera si falla y actualiza yt-dlp cada semana.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true">✧</div>
+
+    <section id="comandos">
+      <div class="wrap">
+        <h2 class="section-title">Libro de hechizos</h2>
+        <p class="section-sub">Todos son comandos de barra (<code>/</code>) y funcionan dentro de un servidor. Entra primero a un canal de voz.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Hechizo</th><th>Qué hace</th></tr></thead>
+            <tbody>
+              <tr><td><code>/play cancion:&lt;link o nombre&gt; [siguiente]</code></td><td>Reproduce o pone en cola una canción, playlist o álbum</td></tr>
+              <tr><td><code>/saltar</code></td><td>Salta la canción actual</td></tr>
+              <tr><td><code>/pausa</code> · <code>/reanudar</code></td><td>Pausa o reanuda la música</td></tr>
+              <tr><td><code>/detener</code></td><td>Detiene la música y vacía la cola</td></tr>
+              <tr><td><code>/cola [pagina]</code></td><td>Muestra la cola de reproducción</td></tr>
+              <tr><td><code>/sonando</code></td><td>Muestra la canción que está sonando</td></tr>
+              <tr><td><code>/volumen &lt;0-150&gt;</code></td><td>Cambia el volumen</td></tr>
+              <tr><td><code>/repetir &lt;modo&gt;</code></td><td>Repite la canción, la cola o nada</td></tr>
+              <tr><td><code>/mezclar</code></td><td>Mezcla la cola al azar</td></tr>
+              <tr><td><code>/quitar &lt;posicion&gt;</code></td><td>Quita una canción de la cola</td></tr>
+              <tr><td><code>/salir</code></td><td>Saca al bot del canal de voz</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true">✦</div>
+
+    <section id="tecnologia">
+      <div class="wrap">
+        <h2 class="section-title">El viaje de una canción</h2>
+        <p class="section-sub">Del pedido a tus oídos en unos 5 segundos.</p>
+        <div class="steps">
+          <div class="card step">
+            <h3>Recibe el pedido</h3>
+            <p>Escribes <code>/play</code> con un link o un nombre y Theorita reconoce si es YouTube, Spotify o una búsqueda.</p>
+          </div>
+          <div class="card step">
+            <h3>Busca la melodía</h3>
+            <p>Spotify no comparte su audio, así que el bot lee el título y el artista y busca ese tema en YouTube.</p>
+          </div>
+          <div class="card step">
+            <h3>Prepara el hechizo</h3>
+            <p>yt-dlp obtiene el audio y FFmpeg lo convierte al formato que usa Discord.</p>
+          </div>
+          <div class="card step">
+            <h3>Suena en tu canal</h3>
+            <p>El audio llega cifrado al canal de voz y la cola sigue con la siguiente canción.</p>
+          </div>
+        </div>
+
+        <h3 class="subhead">Ingredientes del hechizo</h3>
+        <div class="badges badges-left">
+          <span class="badge">Python 3.13</span>
+          <span class="badge">discord.py 2.7</span>
+          <span class="badge">yt-dlp</span>
+          <span class="badge">FFmpeg</span>
+          <span class="badge">Spotipy</span>
+          <span class="badge">MongoDB</span>
+          <span class="badge">Windows 11 + NSSM</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <div class="scroll">
+          <h2 class="section-title">¿Comenzamos el viaje?</h2>
+          <p class="section-sub">Invita a Theorita a tu servidor y escribe <code>/play</code>.</p>
+          <a class="btn btn-primary" href="https://discord.com/oauth2/authorize?client_id=1581525730779602967&amp;scope=bot+applications.commands&amp;permissions=3165184" target="_blank" rel="noopener">✦ Agregar a tu servidor</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Theorita. No está afiliado a Discord, YouTube ni Spotify.</span>
+      <nav>
+        <a href="privacidad.html">Política de privacidad</a>
+        <a href="terminos.html">Condiciones de servicio</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
